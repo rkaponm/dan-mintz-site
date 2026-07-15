@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Tour Dates — Dan Mintz</title>
+<meta name="description" content="Dan Mintz live stand-up tour dates and tickets." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="specials/specials.css" />
+<style>
+  .shows{margin-top:8px;}
+  .trow{display:grid; grid-template-columns:160px 1fr auto; gap:24px; align-items:center; padding:22px 0; border-top:1px solid var(--hair);}
+  .trow:last-child{border-bottom:1px solid var(--hair);}
+  .trow .d{font-family:var(--mono); font-size:14px; color:var(--ink);}
+  .trow .c{font-family:var(--display); text-transform:uppercase; font-size:clamp(22px,3vw,34px); line-height:1; letter-spacing:.4px;}
+  .trow .v{font-size:14px; color:var(--muted); margin-top:3px;}
+  .trow .t{font-family:var(--mono); font-size:12px; letter-spacing:.1em; text-transform:uppercase; border:1.5px solid var(--ink); padding:10px 18px; border-radius:2px; white-space:nowrap;}
+  .trow .t:hover{background:var(--ink); color:var(--paper);}
+  .trow .t.sold{border-color:var(--hair); color:var(--muted); cursor:default;}
+  .trow .t.sold:hover{background:transparent; color:var(--muted);}
+  .nodates{padding:52px 0; border-top:1px solid var(--hair); border-bottom:1px solid var(--hair); text-align:center; font-family:var(--display); text-transform:uppercase; font-size:clamp(22px,3.4vw,34px); color:var(--muted); letter-spacing:.5px;}
+  .past2{margin-top:36px; border-top:1px solid var(--hair); padding-top:16px;}
+  .past2 summary{font-family:var(--mono); font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); cursor:pointer; list-style:none;}
+  .past2 summary::-webkit-details-marker{display:none;}
+  .past2 summary::before{content:"+ "; color:var(--red);}
+  .past2[open] summary::before{content:"\2013 ";}
+  .past2 .pr{display:grid; grid-template-columns:130px 1fr; gap:18px; padding:11px 0; border-top:1px solid var(--hair); font-size:14px; color:var(--muted);}
+  .past2 .pr:first-of-type{margin-top:14px;}
+  .past2 .pr span:first-child{font-family:var(--mono); font-size:13px; color:var(--ink);}
+  .nl{margin-top:56px; background:var(--paper2); border-radius:12px; padding:34px 30px; text-align:center;}
+  .nl h3{font-family:var(--display); text-transform:uppercase; font-size:28px; margin:0 0 8px;}
+  .nl p{color:var(--muted); margin:0 0 20px;}
+  .nl form{display:flex; max-width:420px; margin:0 auto; border:1.5px solid var(--ink); border-radius:2px; overflow:hidden;}
+  .nl input{flex:1; border:0; background:transparent; padding:14px 16px; font-family:var(--mono); font-size:13px; color:var(--ink); outline:none;}
+  .nl button{border:0; background:var(--ink); color:var(--paper); font-family:var(--mono); font-size:11px; letter-spacing:.1em; text-transform:uppercase; padding:0 22px; cursor:pointer;}
+  .nl button:hover{background:var(--red);}
+  .nl .note{font-family:var(--mono); font-size:11px; color:var(--muted); margin-top:12px; min-height:14px;}
+  @media(max-width:640px){ .trow{grid-template-columns:96px 1fr;} .trow .t{grid-column:2; justify-self:start; margin-top:6px;} .past2 .pr{grid-template-columns:92px 1fr; gap:12px;} }
+</style>
+</head>
+<body>
+<header>
+  <div class="nav">
+    <a href="index.html" class="brand">Dan Mintz<b>.</b></a>
+    <nav class="nav-links">
+      <a href="index.html#specials">Special</a>
+      <a href="index.html#watch">Video</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="shero">
+  <span class="ghost" aria-hidden="true">Live</span>
+  <div class="bulbs"></div>
+  <div class="inner">
+    <div>
+      <div class="meta">Live</div>
+      <h1>Tour<br/>dates</h1>
+      <p>Where to catch a live show. New dates are added as they're booked.</p>
+      <div class="btnrow"><a class="btn btn-light" href="#dates">See dates</a></div>
+    </div>
+    <div class="coverblock"><div class="ct">On<br/>tour</div><div class="cs">Dan Mintz &middot; Live</div></div>
+  </div>
+  <div class="bulbs"></div>
+</section>
+
+<section class="detail" id="dates">
+  <div class="wrap">
+    <a class="back" href="index.html">&larr; Home</a>
+
+    <!-- ============================================================
+         TOUR DATES
+         • To ADD a show: copy one ".trow" block and edit the date,
+           city, venue, and the ticket link (href).
+         • Mark a show sold out: change class "t" to "t sold" and the
+           text to "Sold out" (and remove the href).
+         • When there are NO shows: delete every ".trow" block below,
+           then remove the comment markers around the "NO DATES" block
+           so it shows instead. The signup below always stays visible.
+         ============================================================ -->
+    <div class="shows">
+      <div class="trow"><span class="d">Feb 13, 2026</span><div><div class="c">Brooklyn, NY</div><div class="v">The Bell House</div></div><a href="#" class="t">Tickets</a></div>
+      <div class="trow"><span class="d">Feb 27, 2026</span><div><div class="c">Chicago, IL</div><div class="v">The Den Theatre</div></div><span class="t sold">Sold out</span></div>
+      <div class="trow"><span class="d">Mar 14, 2026</span><div><div class="c">Austin, TX</div><div class="v">Cap City Comedy Club</div></div><a href="#" class="t">Tickets</a></div>
+      <div class="trow"><span class="d">Apr 03, 2026</span><div><div class="c">Denver, CO</div><div class="v">Comedy Works</div></div><a href="#" class="t">Tickets</a></div>
+      <div class="trow"><span class="d">Apr 18, 2026</span><div><div class="c">Seattle, WA</div><div class="v">The Neptune Theatre</div></div><a href="#" class="t">Tickets</a></div>
+      <div class="trow"><span class="d">May 09, 2026</span><div><div class="c">Los Angeles, CA</div><div class="v">Largo at the Coronet</div></div><a href="#" class="t">Tickets</a></div>
+    </div>
+
+    <!-- NO DATES — remove the surrounding comment lines (this one and the one below)
+         to show this when there are no scheduled shows:
+    <div class="nodates">No dates currently scheduled</div>
+    -->
+
+    <details class="past2">
+      <summary>Past shows</summary>
+      <div class="pr"><span>Nov 14, 2025</span><span>Portland, OR &mdash; Aladdin Theater</span></div>
+      <div class="pr"><span>Nov 02, 2025</span><span>Minneapolis, MN &mdash; Cedar Cultural Center</span></div>
+      <div class="pr"><span>Oct 19, 2025</span><span>Toronto, ON &mdash; Comedy Bar</span></div>
+      <div class="pr"><span>Oct 04, 2025</span><span>Boston, MA &mdash; The Wilbur</span></div>
+    </details>
+
+    <!-- Email signup — always visible, even when there are no dates -->
+    <div class="nl" id="notify">
+      <h3>Get show alerts</h3>
+      <p>Join the list and be the first to know when new dates are announced.</p>
+      <form id="nlForm" novalidate>
+        <input type="email" id="nlEmail" placeholder="your email" aria-label="Email address" />
+        <button type="submit">Sign up</button>
+      </form>
+      <div class="note" id="nlNote"></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <a href="index.html" class="fbrand">Dan Mintz<b>.</b></a>
+  <div class="fnote">&copy; 2026 Dan Mintz &middot; Demo</div>
+</footer>
+
+<script>
+(function(){
+  var f = document.getElementById('nlForm'); if (!f) return;
+  f.addEventListener('submit', function(e){
+    e.preventDefault();
+    var em = document.getElementById('nlEmail').value.trim();
+    var n = document.getElementById('nlNote');
+    var ok = /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em);
+    n.textContent = ok ? "Thanks — you're on the list." : "Please enter a valid email.";
+    n.style.color = ok ? 'var(--muted)' : 'var(--red)';
+    if (ok) f.reset();
+  });
+})();
+</script>
+</body>
+</html>
