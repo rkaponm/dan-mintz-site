@@ -313,12 +313,14 @@
 
   /* FOOTER */
   footer{background:var(--ink); color:var(--paper); padding:clamp(64px,8vw,110px) 0 48px;}
-  .foot-top{display:grid; grid-template-columns:1.5fr 1fr 1fr 0.7fr; gap:32px;}
+  .foot-top{display:grid; grid-template-columns:1fr 1fr; gap:40px; max-width:760px;}
   .foot-top h2{color:var(--paper); margin-bottom:14px;}
   .foot-lede{color:#cfc9bd; max-width:30ch;}
-  .foot-col h4{font-family:var(--mono); font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:rgba(244,242,235,.55); margin:0 0 14px;}
-  .foot-col a{display:block; font-size:15px; line-height:1.4; padding:4px 0; color:var(--paper);}
+  .foot-col h4{font-family:var(--mono); font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:rgba(244,242,235,.55); margin:0 0 16px;}
+  .foot-col a{display:block; font-size:15px; line-height:1.4; padding:0 0 16px; color:var(--paper);}
+  .foot-col a:last-child{padding-bottom:0;}
   .foot-col a:hover{color:var(--red);}
+  .foot-col a b{font-weight:600;}
   .foot-col .ph{white-space:nowrap; font-family:var(--mono); font-size:13px; color:rgba(244,242,235,.72);}
   .social{display:flex; gap:18px; align-items:center; margin-top:6px;}
   .social .ic{color:var(--paper); display:inline-flex; transition:color .15s;}
@@ -489,9 +491,9 @@
     <div class="portrait"><img src="img/dan-2.jpg" alt="Dan Mintz" data-parallax /></div>
     <div class="bio-body">
       <div class="kicker"><span class="num">02</span><span>About</span></div>
-      <h2>The<br/>bio</h2>
       <!-- SINGLE BIO — Dan's official supplied bio, verbatim (source: "Mintz bio 7_6_2026.docx").
-           This is the only bio on the site; there is no separate short/long version. -->
+           This is the only bio on the site; there is no separate short/long version.
+           No heading per client — the "About" kicker leads straight into the text. -->
       <p>Originally from Anchorage, Alaska, Dan Mintz began his standup career in Boston, going on to perform on shows such as <em>Late Show with David Letterman</em>, <em>Late Night with Conan O&rsquo;Brien</em>, and <em>The Tonight Show</em>. His stand-up album, <em>The Stranger</em>, was identified as one of the year&rsquo;s best by New York Magazine&rsquo;s Vulture.com.</p>
       <p class="small">Best known as the voice of Tina on <em>Bob&rsquo;s Burgers</em>, Dan also voices TV on <em>Adventure Time</em>, and has guest starred on <em>Silicon Valley</em>, <em>The Goldbergs</em>, and <em>Speechless</em>, while writing for shows such as <em>Nathan for You</em>, <em>Important Things with Demetri Martin</em>, and the Emmy Award-winning series <em>Veep</em>. Dan recently released the comedy special, <em>Dan Mintz: Well Rounded Entertainer</em>, animated by Bento Box.</p>
     </div>
@@ -499,9 +501,9 @@
 </section>
 
 <section class="news" id="newsletter">
-  <span class="ghost" aria-hidden="true" data-drift="-1">Newsletter</span>
+  <span class="ghost" aria-hidden="true" data-drift="-1">Mailing list</span>
   <div class="wrap">
-    <h2>Newsletter</h2>
+    <h2>Mailing list</h2>
     <p class="lede">Tour dates, new releases, and other announcements.</p>
     <!-- ============================================================
          MAILING LIST — NOT YET CONNECTED. Pending Dan's choice of
@@ -533,18 +535,10 @@
   <span class="ghost" aria-hidden="true" data-drift="-1">Contact</span>
   <div class="wrap">
     <div class="foot-top">
-      <div>
-        <div class="kicker"><span>Contact</span></div>
-        <h2>Get in<br/>touch</h2>
-        <p class="foot-lede">For booking, representation, and press, please contact the offices below directly.</p>
-      </div>
       <div class="foot-col">
-        <h4>Booking</h4>
-        <a href="tel:+13108594083">Silvio Lund, WME<br/><span class="ph">310-859-4083</span></a>
-      </div>
-      <div class="foot-col">
-        <h4>Management</h4>
-        <a href="tel:+13102771015">Michael Price, Price Management<br/><span class="ph">310-277-1015</span></a>
+        <h4>Contact</h4>
+        <a href="tel:+13108594083"><b>Booking</b><br/>Silvio Lund, WME<br/><span class="ph">310-859-4083</span></a>
+        <a href="tel:+13102771015"><b>Management</b><br/>Michael Price, Price Management<br/><span class="ph">310-277-1015</span></a>
       </div>
       <div class="foot-col">
         <h4>Follow</h4>
